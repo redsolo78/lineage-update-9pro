@@ -1,0 +1,10 @@
+# file scaricati dallo script
+*.zip
+*.part
+*.img
+
+# log
+*.log
+
+# macOS
+.DS_Store
